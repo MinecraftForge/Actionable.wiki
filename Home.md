@@ -1,1 +1,1 @@
-The Actionable wiki is hosted on [GitHub pages](https://minecraftforge.github.io/Actionable/).
+The Actionable wiki is hosted on [GitHub Pages](https://minecraftforge.github.io/Actionable/).

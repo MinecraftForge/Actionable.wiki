@@ -1,0 +1,1 @@
+The wiki is hosted on [GitHub Pages](https://minecraftforge.github.io/Actionable/)
